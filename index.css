@@ -1,0 +1,706 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+   
+  
+} 
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3{
+    font-family: 'Roboto', sans-serif;
+}
+
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+.bagroundimage{
+    background: linear-gradient(to left, rgba(27, 29, 172, 0.4), rgba(56, 56, 221, 0.7)), url("./images/coins-8619515_1280.jpg") ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:center;
+    background-attachment: fixed;
+   
+}
+
+
+.img-hero{
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.bolsa-inversores{
+    color: #fff;
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-weight: bolder;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: oblique;
+}
+
+
+
+.gradient-1{
+       background-color: rgba(78, 61, 233, 0.185);
+           padding: 2rem 0;
+   
+
+}
+
+.nav{
+    width: 100%;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+  
+
+
+}
+
+
+
+
+ul{
+     width: 45%;
+     display: flex;
+     margin-right: -3rem;
+     gap: 45px;
+     list-style: none;
+     align-items: flex-start;
+
+}
+
+a{
+       color: #fff;
+       text-decoration: none;
+       font-size: 11px;
+       letter-spacing: 1px; 
+       text-transform: uppercase;
+       font-weight: 600;
+       position: relative;
+
+}
+
+a:hover::before{
+    content: "";
+    position: absolute;
+    z-index: 9;
+    bottom: -4px;
+    background-color: #fff;
+    width: 100%;
+    height: 2px;
+
+}
+
+
+
+
+.flex-hero{
+    display: flex;
+    justify-content: center;
+     flex-direction: row-reverse;
+     align-items: center;
+
+    gap: 1rem;
+}
+
+
+
+.hero-section h1{
+    padding-top: 20px;
+    text-shadow: 20px 44px 55px #000;
+    color: #fff;
+}
+
+.hero-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2.5rem 0px;
+}
+
+
+.hero-section figure {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.hero-section figure {
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+    width: 66rem;
+    max-width: 100%;
+    height: 350px;
+    margin-top: 4rem;
+}
+
+.hero-section figure img.imagen {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: 1px solid #fff;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.hero-section figure img.imagen.active {
+    opacity: 1;
+}
+figure{
+ margin-top: 4rem;
+}
+
+.hero-info{
+     display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    justify-content: start;
+    align-items: center;
+    padding: 1.5rem;
+
+}
+
+
+
+
+.hero-info h1 {
+    font-size: 40px;
+    letter-spacing: .7px;
+
+}
+
+.hero-info h2{
+ align-self: flex-start;
+   text-align: start;
+   font-size: 16px;
+   color: #fff;
+   margin-left: 8rem;
+
+
+
+}
+
+.hero-info p{
+    width: 80%;
+    line-height: 1.7;
+    letter-spacing: 1px;
+    color: #fff;
+    font-size: 15px;
+    text-shadow: 8px 15px 20px #000;
+    background-color:  rgb(1, 2, 17);
+    padding: 2rem;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    transform: rotateX(20deg);
+}
+
+.hero-info p:hover{
+    width: 80%;
+    line-height: 1.7;
+    letter-spacing: 1px;
+    color:rgb(1, 2, 17);
+    font-size: 15px;
+    text-shadow: 8px 15px 20px #000;
+    background-color: #fff ;
+    padding: 2rem;
+    border: 2px solid #fff;
+    border-radius: 8px;
+    transform: rotateX(20deg);
+}
+
+.hero-info button{
+  background-color: #ffff;
+  color: rgba(27, 29, 172, 1) ;
+  padding: 10px 60px;
+  border-radius: 20px;
+  font-weight: bolder;
+  border: 2px solid rgba(27, 29, 172, 0.75);
+  margin-top: 3rem;
+  letter-spacing: 1px;
+}  
+
+
+.hero-info button:hover{
+  background-color:  rgba(27, 29, 172, 1) ;
+  color:#fff;
+  padding: 10px 60px;
+  border-radius: 20px;
+  font-weight: bolder;
+  border: 2px solid rgba(27, 29, 172, 0.75);
+  margin-top: 3rem;
+  letter-spacing: 1px;
+}
+.card-main img{
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    aspect-ratio: 1/4;
+}
+
+.container-card-main{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 3.5rem 1rem;
+    gap: 1.5rem;
+}
+
+.card-main{
+    background-color: rgba(27, 29, 172, 0.75) ;
+    padding: 1.5rem 1rem;
+    box-shadow:  5px 10px 12px rgba(241, 238, 238, 0.808);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: .7rem;
+    color: #fff;
+    border: 1px solid #fff;
+    z-index: 1;
+
+} 
+
+.card-main:hover{
+    background-color:rgba(241, 238, 238, 0.808); 
+    color: hsl(239, 73%, 39%)  ;
+     box-shadow:  5px 10px 12px hsl(239, 73%, 39%);
+     
+}
+
+.title{
+    font-size: 20px;
+   
+    
+}
+
+
+
+
+.sub{
+    font-size: 13px;
+    align-self: flex-start;
+    font-weight: bolder;
+}
+
+.card-main p{
+    font-size: 12.5px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+  
+}
+
+
+main{
+    position: relative;
+    isolation: isolate;
+   
+  
+    
+       
+}
+
+video{
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index:-1;
+}
+
+.imagen{
+    display: none !important;
+    
+}
+
+.active{
+    display: block !important;
+}
+
+
+
+.section-two{
+    padding: 5rem 16px;
+    width: 100%;
+    height: auto;
+    background-attachment: fixed;
+    background: linear-gradient(to right,rgba(24, 53, 218, 0.658),rgba(39, 66, 224, 0.758)), url("./images/digital-money-with-bitcoin-symbol-and-network-connection-concept-elements-of-this-image-furnished-by-nasa-photo.jpg");
+     background-size: cover;
+     background-repeat: no-repeat;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     gap: 5rem;
+     align-items: center;
+
+}
+
+.content-section-two{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.content-section-two p{
+     width: 40%;
+     color: hsl(0, 30%, 96%);
+     text-shadow: 2px 2px 10px #000;
+     background: transparent;
+     font-size: 30px;
+     text-transform: uppercase;
+     letter-spacing: 1px;
+     font-weight: bolder;
+       font-family: 'Roboto', sans-serif;
+       line-height: 1.5;
+       
+   
+}
+
+
+
+
+
+
+
+
+.content-section-two img{
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+    border: 1px solid rgba(241, 238, 238, 0.808);
+    object-fit: cover;
+   
+}
+
+
+
+
+
+
+.card-main,
+.content-section-two{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.card-main.visible,
+.content-section-two.visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.card-main:nth-child(2){ transition-delay: 0.15s; }
+.card-main:nth-child(3){ transition-delay: 0.3s; }
+.card-main:nth-child(4){ transition-delay: 0.45s; }
+
+
+
+.footer{
+    background: linear-gradient(to right, rgb(1, 1, 15), rgb(1, 2, 17));
+    color: #fff;
+    padding: 4rem 0 0;
+}
+
+.footer-container{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+}
+
+.footer-col h3{
+    font-size: 18px;
+    margin-bottom: 1.2rem;
+}
+
+.footer-col p{
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+.footer-links{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-links a,
+.footer-links span{
+    font-size: 14px;
+    text-transform: none;
+    letter-spacing: 0.5px;
+    opacity: 0.85;
+    transition: opacity .3s ease;
+}
+
+.footer-links a:hover{
+    opacity: 1;
+}
+
+.footer-links i{
+    margin-right: 8px;
+}
+
+.social{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.social a{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    transition: background .3s ease, transform .3s ease, color .3s ease;
+}
+
+.social a:hover{
+    background: #fff;
+    color: rgba(27, 29, 172, 1);
+    transform: translateY(-4px);
+}
+
+.footer-bottom{
+    margin-top: 3rem;
+    padding: 1.5rem 0;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom p{
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px){
+
+    .container-card-main{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-section figure{
+        width: 92%;
+        height: 300px;
+    }
+
+    .hero-info h2{
+        margin-left: 2rem;
+    }
+
+    .hero-info p{
+        width: 90%;
+    }
+
+    .content-section-two{
+        width: 100%;
+    }
+
+    .content-section-two img{
+        width: 45vw;
+    }
+
+    .content-section-two p{
+        font-size: 24px;
+    }
+
+    main{
+        overflow: hidden;
+    }
+
+    video{
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+
+/* ================= CELULAR GRANDE ================= */
+@media (max-width: 768px){
+
+    .bagroundimage{
+        background-attachment: scroll;
+    }
+
+    .gradient-1{
+        padding: 1.2rem 0;
+    }
+
+    .nav{
+        flex-direction: column;
+        gap: 1.2rem;
+    }
+
+    ul{
+        width: 100%;
+        margin-right: 0;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .bolsa-inversores{
+        font-size: 20px;
+    }
+
+    .img-hero{
+        width: 70px;
+    }
+
+    .hero-section{
+        padding: 1.5rem 0;
+    }
+
+    .hero-section figure{
+        height: 220px;
+        margin-top: 2rem;
+    }
+
+    .hero-info{
+        padding: 1rem;
+        gap: 1.2rem;
+    }
+
+    .hero-info h1{
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .hero-info h2{
+        align-self: center;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .hero-info p{
+        width: 100%;
+        padding: 1.2rem;
+        font-size: 14px;
+    }
+
+    .hero-info button{
+        margin-top: 1.5rem;
+    }
+
+    .container-card-main{
+        width: 100%;
+        padding: 2.5rem 1rem;
+    }
+
+    .section-two{
+        padding: 3rem 16px;
+        gap: 3rem;
+    }
+
+    .content-section-two{
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .content-section-two:nth-child(2){
+        flex-direction: column-reverse;
+    }
+
+    .content-section-two img{
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .content-section-two p{
+        width: 100%;
+        font-size: 20px;
+        text-align: center;
+    }
+}
+
+
+/* ================= CELULAR ================= */
+@media (max-width: 600px){
+
+    .container-card-main{
+        grid-template-columns: 1fr;
+    }
+
+    .card-main img{
+        width: 100%;
+        height: 170px;
+        aspect-ratio: auto;
+    }
+
+    .hero-section figure{
+        height: 180px;
+    }
+
+    .hero-info h1{
+        font-size: 26px;
+    }
+
+    .hero-info button{
+        padding: 10px 40px;
+    }
+
+    .content-section-two p{
+        font-size: 17px;
+    }
+    .footer-container{
+    width: 90%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 2.5rem;
+}
+}
+
+
+/* ================= CELULAR CHICO ================= */
+@media (max-width: 400px){
+
+    ul{
+        gap: 14px;
+    }
+
+    a{
+        font-size: 10px;
+    }
+
+    .hero-info p{
+        font-size: 13px;
+        padding: 1rem;
+    }
+
+    .title{
+        font-size: 18px;
+    }
+}
